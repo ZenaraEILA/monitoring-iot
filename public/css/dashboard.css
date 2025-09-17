@@ -1,0 +1,82 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f1f8e9, #e3f2fd);
+    min-height: 100vh;
+  }
+
+  /* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #0d47a1, #1976d2);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+  /* Card Style */
+.card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+  /* Efek Glow untuk angka */
+.glow {
+    animation: glowPulse 2s infinite alternate;
+}
+@keyframes glowPulse {
+    from { text-shadow: 0 0 8px rgba(255, 0, 0, 0.7), 0 0 15px rgba(255, 0, 0, 0.5); transform: scale(1); }
+    to   { text-shadow: 0 0 20px rgba(255, 0, 0, 1), 0 0 40px rgba(255, 0, 0, 0.8); transform: scale(1.1); }
+}
+
+  /* Efek Glow biru (kelembaban) */
+.glow-blue {
+    animation: glowBlue 2s infinite alternate;
+}
+@keyframes glowBlue {
+    from { text-shadow: 0 0 8px rgba(33, 150, 243, 0.7), 0 0 15px rgba(33, 150, 243, 0.5); transform: scale(1); }
+    to   { text-shadow: 0 0 20px rgba(33, 150, 243, 1), 0 0 40px rgba(33, 150, 243, 0.8); transform: scale(1.1); }
+}
+
+  /* Efek Bounce masuk */
+.bounce-in {
+    animation: bounceIn 1s ease;
+}
+@keyframes bounceIn {
+    0% { transform: scale(0.3); opacity: 0; }
+    50% { transform: scale(1.1); opacity: 1; }
+    70% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+  /* Efek Breathing */
+.breathing {
+    animation: breathing 3s ease-in-out infinite;
+}
+@keyframes breathing {
+    0%, 100% { transform: scale(1); opacity: 0.9; }
+    50% { transform: scale(1.08); opacity: 1; }
+}
+
+  /* Efek Gradient Moving Text (untuk Tidak Nyaman) */
+.gradient-text {
+    background: linear-gradient(270deg, #ff5722, #ff9800, #f44336, #e91e63);
+    background-size: 600% 600%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 6s ease infinite;
+}
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+  /* Footer */
+footer {
+    background: linear-gradient(90deg, #1976d2, #0d47a1);
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+}
